@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.local
+.DS_Store
+build/
+dist/
+*.log
+uploads/*.jpg
+uploads/*.png
+uploads/*.jpeg
